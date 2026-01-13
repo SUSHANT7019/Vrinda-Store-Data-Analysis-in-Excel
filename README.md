@@ -38,7 +38,7 @@ Order Status: The operations are highly efficient with a 92% delivery rate.
 Returns/Cancellations: The return and cancellation rates are low (combined < 8%), suggesting good product quality and logistics management.
 
 <hr><hr>
-Conclusion
+###Conclusion: <br>
 Vrinda Store is a successful women-centric fashion brand that thrives on e-commerce marketplaces. The business is heavily reliant on the Adult Female demographic purchasing traditional/fusion wear (Sets, Kurtas).
 
 <hr><hr>
